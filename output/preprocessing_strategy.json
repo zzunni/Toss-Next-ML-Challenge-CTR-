@@ -1,0 +1,31 @@
+{
+  "data_loading": {
+    "method": "chunked_loading",
+    "chunk_size": 100000,
+    "sample_ratio": 0.01
+  },
+  "feature_engineering": {
+    "imbalance_handling": "focal_loss",
+    "pos_weight": 51.65289256198347
+  },
+  "encoding_strategy": {
+    "gender": "one_hot",
+    "age_group": "one_hot",
+    "inventory_id": "one_hot",
+    "day_of_week": "one_hot",
+    "hour": "cyclical_encoding",
+    "seq": "hash_bucket"
+  },
+  "validation_strategy": {
+    "method": "time_series_split",
+    "n_splits": 5,
+    "purge_gap": 100000,
+    "group_by": "inventory_id"
+  },
+  "memory_optimization": {
+    "dtype_optimization": true,
+    "chunk_processing": true,
+    "feature_selection": true,
+    "vif_threshold": 20
+  }
+}

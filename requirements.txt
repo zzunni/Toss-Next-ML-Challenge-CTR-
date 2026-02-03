@@ -1,0 +1,13 @@
+# CTR 광고 예측 모델 - 의존성
+# Python 3.8+ 권장
+
+pandas>=1.3.0
+numpy>=1.21.0
+pyarrow>=6.0.0
+scikit-learn>=1.0.0
+torch>=1.10.0
+tqdm>=4.62.0
+
+# EDA (data_analysis_report.py 사용 시)
+matplotlib>=3.5.0
+seaborn>=0.11.0

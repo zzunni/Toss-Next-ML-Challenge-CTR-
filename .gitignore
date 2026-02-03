@@ -1,0 +1,39 @@
+# 가상환경
+ctr_env/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.egg-info/
+dist/
+build/
+
+# 대용량 데이터 (데이콘에서 받은 후 프로젝트 루트에 두세요)
+*.parquet
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 모델 체크포인트 (학습 시 생성)
+*.pth
+
+# 제출 파일 (재생성 가능)
+improved_submission.csv
+quick_improved_submission.csv
